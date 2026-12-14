@@ -1,0 +1,24 @@
+-- Merging decision tree log ---
+manifest
+ADDED from D:\Projects\Onella\FinanceApp\Personal-Finance-manager\modules\android-sms-reader\android\src\main\AndroidManifest.xml:1:1-4:12
+INJECTED from D:\Projects\Onella\FinanceApp\Personal-Finance-manager\modules\android-sms-reader\android\src\main\AndroidManifest.xml:1:1-4:12
+	package
+		INJECTED from D:\Projects\Onella\FinanceApp\Personal-Finance-manager\modules\android-sms-reader\android\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from D:\Projects\Onella\FinanceApp\Personal-Finance-manager\modules\android-sms-reader\android\src\main\AndroidManifest.xml:1:11-69
+uses-permission#android.permission.READ_SMS
+ADDED from D:\Projects\Onella\FinanceApp\Personal-Finance-manager\modules\android-sms-reader\android\src\main\AndroidManifest.xml:2:3-65
+	android:name
+		ADDED from D:\Projects\Onella\FinanceApp\Personal-Finance-manager\modules\android-sms-reader\android\src\main\AndroidManifest.xml:2:20-62
+uses-permission#android.permission.RECEIVE_SMS
+ADDED from D:\Projects\Onella\FinanceApp\Personal-Finance-manager\modules\android-sms-reader\android\src\main\AndroidManifest.xml:3:3-68
+	android:name
+		ADDED from D:\Projects\Onella\FinanceApp\Personal-Finance-manager\modules\android-sms-reader\android\src\main\AndroidManifest.xml:3:20-65
+uses-sdk
+INJECTED from D:\Projects\Onella\FinanceApp\Personal-Finance-manager\modules\android-sms-reader\android\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from D:\Projects\Onella\FinanceApp\Personal-Finance-manager\modules\android-sms-reader\android\src\main\AndroidManifest.xml
+INJECTED from D:\Projects\Onella\FinanceApp\Personal-Finance-manager\modules\android-sms-reader\android\src\main\AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from D:\Projects\Onella\FinanceApp\Personal-Finance-manager\modules\android-sms-reader\android\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from D:\Projects\Onella\FinanceApp\Personal-Finance-manager\modules\android-sms-reader\android\src\main\AndroidManifest.xml
